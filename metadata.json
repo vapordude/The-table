@@ -1,0 +1,10 @@
+{
+  "name": "AI Tabletop RPG Game Master",
+  "description": "A 2-Player Tabletop RPG Game-Master web app that acts like a lightweight SillyTavern. It features an AI GM powered by Gemini, procedural scene generation, and a chat-based interface for an immersive role-playing experience.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
